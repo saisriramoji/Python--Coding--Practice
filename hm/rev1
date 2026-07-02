@@ -1,0 +1,3 @@
+a="arrahj"
+s=' '.join(reversed(a))
+print(s)

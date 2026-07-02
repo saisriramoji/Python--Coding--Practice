@@ -1,0 +1,10 @@
+arr = [2, 0, 0,1,0,4,0]
+
+result = []
+
+for num in arr:
+    if num!= 0:
+        result.append(num)
+
+
+print(result)

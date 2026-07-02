@@ -1,0 +1,15 @@
+def miss_value(arr):
+    n= len(arr)
+
+    for i in range(n+1):
+        found= False
+    
+        for num in arr:
+            if num==i:
+                found=True
+                break
+
+        if not found:
+            return i
+arr= [2,0,4,5]
+print(miss_value(arr))

@@ -1,0 +1,12 @@
+arr=[1,3,5,2,8]
+
+largest = second = float ('-inf')
+
+for num in arr:
+    if num>largest:
+        second=largest
+        largest=num
+    elif num>second and num!=largest:
+        second=num
+        
+print("second largest number is:", second)

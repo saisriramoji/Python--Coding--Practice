@@ -1,0 +1,11 @@
+def insertion_sort(arr):
+    for i in range(1, len(arr)):
+        for j in range(i):
+
+            while arr[j-1] > arr[j] and j>0:
+                arr[j-1], arr[j] = arr[j], arr[j-1]
+                
+
+arr= [2,5,1,6,7,4]
+insertion_sort(arr)
+print(arr)

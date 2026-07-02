@@ -1,0 +1,12 @@
+def sort(arr):
+
+    for i in range(0, len(arr)-1):
+        curr_min_indx=i
+        for j in range(i+1, len(arr)):
+            if arr[j] < arr[curr_min_indx]:
+                curr_min_indx = j
+        arr[i], arr[curr_min_indx] = arr[curr_min_indx], arr[i]
+
+arr = [11, 3,5,2,1,7,10,6]
+sort(arr)
+print(arr)

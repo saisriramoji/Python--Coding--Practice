@@ -1,0 +1,23 @@
+def anagrams(s1,s2):
+    if len(s1)!=len(s2):
+        return False
+    
+    for ch in s1:
+        count1=0
+        count2=0
+
+        for c in s1:
+            if c==ch:
+                count1+=1
+
+        for c in s2:
+            if c==ch:
+                count2+=1
+        
+        if count1!=count2:
+            return False
+    return True
+
+s1="listen"
+s2="silent"
+print(anagrams(s1,s2))

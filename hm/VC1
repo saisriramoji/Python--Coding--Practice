@@ -1,0 +1,14 @@
+s=input("enter the string")
+
+vowel=0
+consonent=0
+
+for ch in s:
+    if ch in "aeiouAEI0U":
+        vowel+=1
+    else:
+        consonent+=1
+
+print("vowel ", vowel)
+print("consonant ", consonent)
+    
